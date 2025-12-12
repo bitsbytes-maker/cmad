@@ -1,8 +1,7 @@
 # CMAD — Convolution Matrix Anomaly Detection
 
 **CMAD** is a lightweight, unsupervised framework for detecting **clusters of negative spatio-temporal anomalies**
-in sequential 2D data.  
-It is designed for applications such as ice melt detection, environmental degradation,
+in sequential 2D data. It is designed for applications such as ice melt detection, environmental degradation,
 loss analysis, and decline-focused change detection.
 
 CMAD operates on **consecutive time steps**, requires **no labels**, and adapts automatically
@@ -88,7 +87,7 @@ print(anomaly_masks.shape)  # (T-1, H, W)
 
 
 ## Demo Code for GPU (cuda)
-cmad = CMAD(device="mps")
+cmad = CMAD(device="cuda")
 cmad.fit_from_array(X_train)
 anomaly_masks = cmad.predict_from_array(X_test)
 
