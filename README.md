@@ -1,4 +1,4 @@
-# CMAD — Convolution Matrix Anomaly Detection
+# Convolution Matrix Anomaly Detection (CMAD)
 
 **CMAD** is a lightweight, unsupervised framework for detecting **clusters of negative spatio-temporal anomalies**
 in sequential 2D data. It is designed for applications such as ice melt detection, environmental degradation,

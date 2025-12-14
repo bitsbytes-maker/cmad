@@ -1,10 +1,22 @@
 Metadata-Version: 2.4
 Name: cmad
-Version: 0.1.0.post2
-Summary: CMAD: Convolution Matrix Anomaly Detection for negative spatio-temporal anomalies
+Version: 0.1.0.post3
+Summary: CMAD: A Lightweight Framework for Extreme Spatio-Temporal Anomaly Detection
 Author: Maloy Kumar Devnath
 License: iHARP
 Project-URL: Homepage, https://github.com/bitsbytes-maker/cmad
+Project-URL: Source, https://github.com/bitsbytes-maker/cmad
+Project-URL: Issues, https://github.com/bitsbytes-maker/cmad/issues
+Project-URL: Paper, https://doi.org/10.1145/3678717.3691280
+Keywords: anomaly-detection,spatio-temporal,geospatial,climate,unsupervised-learning,change-detection,extreme-events
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Science/Research
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Classifier: Topic :: Scientific/Engineering :: GIS
+Classifier: Topic :: Scientific/Engineering :: Atmospheric Science
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3 :: Only
+Classifier: Operating System :: OS Independent
 Requires-Python: >=3.8
 Description-Content-Type: text/markdown
 Requires-Dist: numpy
@@ -12,7 +24,7 @@ Requires-Dist: torch
 Requires-Dist: opencv-python
 Requires-Dist: matplotlib
 
-# CMAD — Convolution Matrix Anomaly Detection
+# Convolution Matrix Anomaly Detection (CMAD)
 
 **CMAD** is a lightweight, unsupervised framework for detecting **clusters of negative spatio-temporal anomalies**
 in sequential 2D data. It is designed for applications such as ice melt detection, environmental degradation,
